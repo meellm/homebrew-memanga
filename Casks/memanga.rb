@@ -1,9 +1,9 @@
 cask "memanga" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.0.0"
-  sha256 arm:   "b751fe74d27304292c872f66dcb143734fdf8b005d8f6c3a7e542e709575be77",
-         intel: "1c47cab71b1754ca609e4285df7fada399a953e9525c3f5705867b49611b4b5e"
+  version "1.0.1"
+  sha256 arm:   "b23c450b6a3d505da156aad99a70bb6034098c8ee863cf1c71598c27d3cfb22c",
+         intel: "c540a6ad9f054192e85734de6b998cb8f07d7c3731c21e2ea44001e60aa3d7aa"
 
   on_arm do
     depends_on macos: :sonoma
